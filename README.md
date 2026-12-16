@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36470088/README.md)
 # Woolems Job Description Generator
 
 A reusable Python project that produces the 15 editable Word job descriptions using the minimalist Woolems document design. It includes the revised Field Technician position (HR-JD-014), not the superseded Laborer position.

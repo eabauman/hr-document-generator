@@ -1,0 +1,1493 @@
+{
+  "company": "Woolems",
+  "header_wordmark": "W O O L E M S",
+  "header_label": "HUMAN RESOURCES  /  POSITION DESCRIPTION",
+  "footer_status": "DRAFT",
+  "footer_date": "DECEMBER 2026",
+  "author": "Woolems Human Resources",
+  "positions": [
+    {
+      "document_id": "HR-JD-001",
+      "title": "Project Manager",
+      "filename": "Woolems Job Description - Project Manager - Modern Draft.docx",
+      "job_family": "Construction Operations",
+      "metadata": [
+        {
+          "label": "REPORTS TO",
+          "value": "To be confirmed"
+        },
+        {
+          "label": "FLSA CLASSIFICATION",
+          "value": "Pending HR review"
+        },
+        {
+          "label": "EMPLOYMENT TYPE",
+          "value": "Full-time (proposed)"
+        },
+        {
+          "label": "WORK LOCATION",
+          "value": "Project sites and office"
+        },
+        {
+          "label": "SUPERVISORY SCOPE",
+          "value": "Project team; direct reports TBD"
+        },
+        {
+          "label": "DOCUMENT STATUS",
+          "value": "Draft for management review"
+        }
+      ],
+      "overview": [
+        "The Project Manager is accountable for the successful delivery of assigned residential and commercial construction projects, from planning and buyout through closeout. The role leads project execution, manages schedule and financial performance, coordinates the project team, and protects quality, safety, contractual compliance and client relationships."
+      ],
+      "duties_page_1": [
+        {
+          "heading": "Planning and schedule management",
+          "bullets": [
+            "Establish project objectives, milestones, resource needs and critical-path schedules; maintain and communicate updates using project scheduling tools.",
+            "Monitor progress against the approved schedule; identify constraints, forecast impacts and coordinate corrective action with the Superintendent and project team."
+          ]
+        },
+        {
+          "heading": "Construction documents and contract administration",
+          "bullets": [
+            "Review plans, specifications and contract documents to identify trade scopes, constructability issues, design conflicts, regulatory requirements and potential risks; pursue appropriate value-engineering opportunities.",
+            "Coordinate permits, inspections and approvals; maintain accurate, current document controls, including drawing revisions, transmittals, requests for information and submittals.",
+            "Administer contract requirements, notices, changes and supporting records; escalate potential disputes, scope gaps or claims promptly."
+          ]
+        },
+        {
+          "heading": "Communication and team leadership",
+          "bullets": [
+            "Serve as a primary project contact for owners, design professionals, subcontractors and internal stakeholders; manage expectations and facilitate timely decisions.",
+            "Lead and document project meetings, including owner-architect-contractor meetings; assign action items, follow up and communicate emerging issues.",
+            "Coordinate project staffing, delegate responsibilities, monitor performance and support team development in partnership with field leadership."
+          ]
+        },
+        {
+          "heading": "Subcontracting and procurement",
+          "bullets": [
+            "Manage bid analysis, scope coverage, negotiation, buyout, subcontract and purchase-order administration within delegated authority.",
+            "Maintain procurement and buyout logs; track long-lead items, vendor commitments, delivery dates and cost-effective purchasing."
+          ]
+        }
+      ],
+      "duties_page_2": [
+        {
+          "heading": "Project financial management",
+          "bullets": [
+            "Manage project budgets, committed costs, actual costs, change exposure, cost-to-complete forecasts and projected profitability; communicate variances and recovery plans.",
+            "Review subcontractor payment applications, change requests and owner requisitions for scope, progress, contract terms and supporting documentation; approve within delegated authority and coordinate monthly billing with Accounting.",
+            "Review project financial reports and client-facing billing deliverables; resolve discrepancies with Accounting and obtain approvals in accordance with company procedures and delegated authority."
+          ]
+        },
+        {
+          "heading": "Quality, safety and project closeout",
+          "bullets": [
+            "Partner with the Superintendent to enforce project safety and quality requirements, conduct site reviews and correct or escalate deficiencies; support compliance with applicable OSHA and company safety requirements.",
+            "Coordinate punch lists, final inspections, turnover, warranties, closeout documentation, subcontract closeout and final financial reconciliation."
+          ]
+        }
+      ],
+      "qualifications": [
+        {
+          "heading": "Required",
+          "bullets": [
+            "Bachelor’s degree in engineering or construction management and at least five years of construction project management experience; or at least ten years of directly related experience in lieu of the degree.",
+            "Working knowledge of construction means, methods and processes, including high-end new construction and renovation; experience estimating and managing self-performed and subcontracted work.",
+            "Proficiency with construction accounting, scheduling, project management and business communication software; strong organizational, analytical and interpersonal skills.",
+            "OSHA 30-hour training, first aid and CPR credentials; Woolems may permit up to six months to obtain required credentials, subject to site and company requirements."
+          ]
+        },
+        {
+          "heading": "Preferred",
+          "bullets": [
+            "Prior responsibility for complex custom residential or commercial construction and coordination of multiple specialty trades."
+          ]
+        }
+      ],
+      "work_environment_and_performance": [
+        "Work includes regular visits to active construction sites and office-based responsibilities. Essential site activities include accessing work areas and observing construction progress and site conditions; reasonable accommodations may be available.",
+        "Performance is evaluated on schedule reliability, financial forecasting and budget management, change and documentation discipline, quality and safety oversight, timely closeout, team leadership and client communication."
+      ],
+      "acknowledgment": [
+        "I acknowledge receipt of this position description and understand the responsibilities and expectations outlined. Duties may evolve to meet business needs."
+      ]
+    },
+    {
+      "document_id": "HR-JD-002",
+      "title": "Project Accountant",
+      "filename": "Woolems Job Description - Project Accountant - Modern Draft.docx",
+      "job_family": "Accounting & Finance",
+      "metadata": [
+        {
+          "label": "REPORTS TO",
+          "value": "PM, Director of Operations and CFO"
+        },
+        {
+          "label": "FLSA CLASSIFICATION",
+          "value": "Pending HR review"
+        },
+        {
+          "label": "EMPLOYMENT TYPE",
+          "value": "Full-time (proposed)"
+        },
+        {
+          "label": "WORK LOCATION",
+          "value": "Office and project sites (confirm)"
+        },
+        {
+          "label": "SUPERVISORY SCOPE",
+          "value": "To be confirmed"
+        },
+        {
+          "label": "DOCUMENT STATUS",
+          "value": "Draft for management review"
+        }
+      ],
+      "overview": [
+        "The Project Accountant is responsible for accurate, timely and complete accounting records for assigned construction projects. The role supports the Project Manager (PM) in project financial administration and operates under the Chief Financial Officer (CFO) for technical accounting, financial controls and company policies and procedures.",
+        "Coordinate operational priorities with the PM and Director of Operations. Escalate unusual, recurring or unapproved costs to the PM and CFO. The CFO coordinates with the PM before issuing non-routine direction affecting established project policies or procedures."
+      ],
+      "duties_page_1": [
+        {
+          "heading": "Owner billing and change management",
+          "bullets": [
+            "Prepare timely, accurate owner payment applications and supporting schedules in coordination with the PM; reconcile billed amounts, retainage, prior billings and approved changes to project records.",
+            "Assist the PM with preparation, tracking and documentation of owner change orders; obtain required approvals before processing and maintain related billing records.",
+            "Research and respond to accounting inquiries from owners, owner representatives and design professionals; coordinate contractual or scope-related issues with the PM."
+          ]
+        },
+        {
+          "heading": "Subcontractor, supplier and vendor transactions",
+          "bullets": [
+            "Maintain accurate accounts payable balances in Viewpoint; match invoices daily to purchase orders, delivery tickets and applicable subcontract documents.",
+            "Validate job and cost-code assignments, contractual allowability, supporting documentation and payment application calculations; flag discrepancies and route invoices to the PM for approval by monthly billing deadlines.",
+            "Prepare subcontractor change orders for PM review and authorized issuance; distribute approved documents daily as applicable and maintain current change records.",
+            "Prepare revised subcontractor payment applications when the PM adjusts approved amounts; communicate corrections to the subcontractor and retain supporting records.",
+            "Process payments following documented approvals and company payment-release controls; track credits, backcharges, retainage and payment holds to help prevent incorrect or duplicate payments.",
+            "Research vendor inquiries and resolve project-level accounting issues in collaboration with the PM; maintain organized vendor records and file or scan original accounting documents into designated systems."
+          ]
+        }
+      ],
+      "duties_page_2": [
+        {
+          "heading": "Project financial reporting and controls",
+          "bullets": [
+            "Maintain complete and accurate job-cost records in accordance with Woolems accounting policies, contract requirements and established procedures; investigate and correct posting discrepancies.",
+            "Assist the PM with budget adjustments, cost tracking and monthly project management reporting; post authorized adjustments and support reconciliation of job-cost, accounts payable, accounts receivable, retainage and work-in-progress records.",
+            "Process approved check requests and employee expense reports; maintain transaction logs or equivalent audit trails to ensure accurate posting and documentation.",
+            "Monitor checks on hold and coordinate supporting documentation and payment status with the Lien Administrator; follow established lien release and payment procedures.",
+            "Identify unusual or continuing costs, unsupported charges, billing discrepancies or control exceptions; communicate concerns to the PM and CFO promptly and document resolution."
+          ]
+        },
+        {
+          "heading": "Project financial closeout",
+          "bullets": [
+            "Assist the PM and Accounting with reconciliation of final subcontractor, supplier and vendor balances, pending credits, retainage, final owner billing and open commitments.",
+            "Coordinate required financial closeout records with the PM and Lien Administrator; verify unresolved items are identified and appropriately escalated before financial closeout."
+          ]
+        }
+      ],
+      "qualifications": [
+        {
+          "heading": "Required (proposed)",
+          "bullets": [
+            "Demonstrated experience in accounting, accounts payable, billing or job-cost administration; solid understanding of accounting fundamentals and financial recordkeeping.",
+            "Proficiency in spreadsheet applications and accounting software; strong attention to detail, organization, discretion and ability to meet recurring deadlines."
+          ]
+        },
+        {
+          "heading": "Preferred (proposed)",
+          "bullets": [
+            "Construction project accounting experience, familiarity with cost-plus billing, payment applications, retainage, change orders and Viewpoint; coursework or degree in accounting, finance or related field."
+          ]
+        }
+      ],
+      "work_environment_and_performance": [
+        "Work is primarily computer-based, with coordination across Accounting, project offices and field teams. Reasonable accommodations may be available.",
+        "Performance is evaluated on accuracy and completeness of records, timely billing and payment processing, reconciliation quality, issue escalation, adherence to internal controls and responsiveness to project stakeholders."
+      ],
+      "acknowledgment": [
+        "I acknowledge receipt of this position description and understand the responsibilities and expectations outlined. Duties may evolve to meet business needs."
+      ]
+    },
+    {
+      "document_id": "HR-JD-003",
+      "title": "Chief Executive Officer (CEO)",
+      "filename": "Woolems Job Description - CEO - Modern Draft.docx",
+      "job_family": "Executive Management",
+      "metadata": [
+        {
+          "label": "REPORTS TO (PROPOSED)",
+          "value": "Ownership / governing body"
+        },
+        {
+          "label": "FLSA CLASSIFICATION",
+          "value": "Pending HR review"
+        },
+        {
+          "label": "EMPLOYMENT TYPE",
+          "value": "Full-time (proposed)"
+        },
+        {
+          "label": "WORK LOCATION",
+          "value": "Office and project sites"
+        },
+        {
+          "label": "SUPERVISORY SCOPE (PROPOSED)",
+          "value": "Executive leadership team"
+        },
+        {
+          "label": "DOCUMENT STATUS",
+          "value": "Draft for management review"
+        }
+      ],
+      "overview": [
+        "The Chief Executive Officer is accountable for Woolems’ strategic direction, enterprise performance, culture and long-term sustainability. The CEO leads the executive team, establishes priorities and decision authority, and ensures the organization delivers exceptional construction services while managing financial, operational and reputational risk."
+      ],
+      "duties_page_1": [
+        {
+          "heading": "Strategy and business performance",
+          "bullets": [
+            "Develop and communicate the company’s strategic plan, growth priorities, annual objectives and operating model in consultation with ownership or the governing body.",
+            "Evaluate market opportunities, project mix, client relationships and capacity; make disciplined decisions about new business, strategic investments and expansion.",
+            "Review enterprise financial and operational results with the CFO and Director of Operations; hold executive leaders accountable for corrective action and agreed performance objectives."
+          ]
+        },
+        {
+          "heading": "Executive leadership and organizational development",
+          "bullets": [
+            "Build and lead the executive team; define reporting relationships, delegated decision rights, succession plans and leadership development priorities.",
+            "Set expectations for ethical conduct, client service, quality, safety and employee accountability; promote a culture that supports timely escalation of concerns.",
+            "Approve organizational structures, workforce plans and material policy changes within established governance and authorization limits."
+          ]
+        },
+        {
+          "heading": "Client and external relationships",
+          "bullets": [
+            "Represent Woolems with key clients, design partners, industry organizations and other external stakeholders; protect the company’s reputation and professional standards.",
+            "Provide executive sponsorship for significant project opportunities and sensitive client matters; coordinate resolution with responsible leaders rather than bypassing project controls."
+          ]
+        }
+      ],
+      "duties_page_2": [
+        {
+          "heading": "Governance, risk and capital allocation",
+          "bullets": [
+            "Approve annual plans, material commitments and investments within delegated authority; obtain ownership or governing-body approval where required.",
+            "Oversee enterprise risk management, including contractual, financial, operational, safety, compliance and business continuity exposures; ensure material issues reach appropriate decision-makers.",
+            "Partner with the CFO on capital needs, liquidity, insurance, bonding, legal matters and external financial relationships; maintain appropriate segregation of responsibilities."
+          ]
+        },
+        {
+          "heading": "Operational oversight",
+          "bullets": [
+            "Hold the Director of Operations accountable for project delivery, staffing and client outcomes; review portfolio risks and significant escalations.",
+            "Monitor the effectiveness of company policies, controls and management reporting; sponsor continuous improvement without displacing the responsibilities of functional leaders."
+          ]
+        }
+      ],
+      "qualifications": [
+        {
+          "heading": "Required (proposed)",
+          "bullets": [
+            "Demonstrated senior leadership experience in construction or a comparable complex project-based business, including responsibility for strategy, financial results and organizational leadership.",
+            "Strong business judgment, understanding of construction delivery and risk, and ability to lead multidisciplinary teams and communicate with diverse stakeholders."
+          ]
+        },
+        {
+          "heading": "Preferred (proposed)",
+          "bullets": [
+            "Executive experience in high-end residential or commercial construction; degree in business, construction management, finance or a related field."
+          ]
+        }
+      ],
+      "work_environment_and_performance": [
+        "Work includes executive office activities, meetings, project-site visits and business travel as needed.",
+        "Performance is evaluated on enterprise financial performance, sustainable growth, client relationships, organizational health, risk management, leadership development and delivery of strategic objectives."
+      ],
+      "acknowledgment": [
+        "I acknowledge receipt of this position description and understand the responsibilities and expectations outlined. Duties may evolve to meet business needs."
+      ]
+    },
+    {
+      "document_id": "HR-JD-004",
+      "title": "Chief Financial Officer (CFO)",
+      "filename": "Woolems Job Description - CFO - Modern Draft.docx",
+      "job_family": "Executive Management / Accounting & Finance",
+      "metadata": [
+        {
+          "label": "REPORTS TO (PROPOSED)",
+          "value": "Chief Executive Officer"
+        },
+        {
+          "label": "FLSA CLASSIFICATION",
+          "value": "Pending HR review"
+        },
+        {
+          "label": "EMPLOYMENT TYPE",
+          "value": "Full-time (proposed)"
+        },
+        {
+          "label": "WORK LOCATION",
+          "value": "Office and project sites"
+        },
+        {
+          "label": "SUPERVISORY SCOPE (PROPOSED)",
+          "value": "Accounting and finance team"
+        },
+        {
+          "label": "DOCUMENT STATUS",
+          "value": "Draft for management review"
+        }
+      ],
+      "overview": [
+        "The Chief Financial Officer is accountable for the company’s financial stewardship, reporting integrity, liquidity and internal control environment. The CFO provides strategic financial leadership, guides executive decision-making and establishes accounting policies and approval controls while supporting the successful financial administration of construction projects."
+      ],
+      "duties_page_1": [
+        {
+          "heading": "Financial strategy, planning and treasury",
+          "bullets": [
+            "Develop annual budgets, cash-flow forecasts, financial plans and scenario analyses; advise executive leadership on performance, capital needs, liquidity and business risk.",
+            "Oversee treasury, banking, financing, credit facilities, cash management, insurance and bonding relationships within established approval authority.",
+            "Monitor profitability, backlog, working capital, collection trends and operating results; recommend actions to improve financial performance and manage exposure."
+          ]
+        },
+        {
+          "heading": "Accounting and financial reporting",
+          "bullets": [
+            "Oversee the general ledger, financial statements, accounts payable and receivable, payroll, retainage, tax reporting and the month-end and year-end close.",
+            "Establish accounting policies and reporting standards; coordinate with external accounting, tax and audit professionals and ensure timely delivery of required financial information.",
+            "Oversee reconciliations of cash, job cost, work in progress, receivables, payables and retainage to the general ledger; investigate material discrepancies and ensure corrective action."
+          ]
+        },
+        {
+          "heading": "Project financial governance",
+          "bullets": [
+            "Oversee construction accounting, owner billing, subcontractor payment administration, cost recognition and project financial reporting; establish review and approval procedures.",
+            "Partner with the Director of Operations and PMs to assess WIP, cost-to-complete forecasts, budget variances, change exposure and projected margins; challenge assumptions and escalate material risks."
+          ]
+        }
+      ],
+      "duties_page_2": [
+        {
+          "heading": "Internal controls, compliance and risk",
+          "bullets": [
+            "Design, maintain and monitor segregation of duties, delegated approval limits, reconciliations, system access and documentation controls in financial workflows.",
+            "Direct technical accounting guidance and resolution of financial exceptions; coordinate non-routine direction affecting established project procedures with appropriate operational leadership.",
+            "Oversee financial aspects of contracts, claims, insurance and compliance matters in coordination with executive leadership and appropriate advisors; maintain financial records and supporting audit trails."
+          ]
+        },
+        {
+          "heading": "Leadership and administration",
+          "bullets": [
+            "Lead, develop and evaluate the finance and accounting team; establish recurring reporting deadlines, review standards and process improvement priorities.",
+            "Support executive oversight of compensation, benefits, HR administration and information systems as assigned; protect confidential employee, client and financial information."
+          ]
+        }
+      ],
+      "qualifications": [
+        {
+          "heading": "Required (proposed)",
+          "bullets": [
+            "Progressive senior financial leadership experience, including financial reporting, treasury, budgeting, internal controls and oversight of accounting teams.",
+            "Strong understanding of construction or project-based accounting, job costing, WIP reporting, financial controls and enterprise accounting systems."
+          ]
+        },
+        {
+          "heading": "Preferred (proposed)",
+          "bullets": [
+            "Degree in accounting, finance or related field; CPA or comparable professional credential; experience with construction accounting systems, cost-plus contracts, bonding and complex project portfolios."
+          ]
+        }
+      ],
+      "work_environment_and_performance": [
+        "Work is primarily office-based, with executive meetings, financial reviews and periodic project-site visits.",
+        "Performance is evaluated on reporting accuracy and timeliness, liquidity, forecast reliability, effectiveness of internal controls, financial risk management and development of the accounting team."
+      ],
+      "acknowledgment": [
+        "I acknowledge receipt of this position description and understand the responsibilities and expectations outlined. Duties may evolve to meet business needs."
+      ]
+    },
+    {
+      "document_id": "HR-JD-005",
+      "title": "Director of Operations",
+      "filename": "Woolems Job Description - Director of Operations - Modern Draft.docx",
+      "job_family": "Construction Operations",
+      "metadata": [
+        {
+          "label": "REPORTS TO (PROPOSED)",
+          "value": "Chief Executive Officer"
+        },
+        {
+          "label": "FLSA CLASSIFICATION",
+          "value": "Pending HR review"
+        },
+        {
+          "label": "EMPLOYMENT TYPE",
+          "value": "Full-time (proposed)"
+        },
+        {
+          "label": "WORK LOCATION",
+          "value": "Office and project sites"
+        },
+        {
+          "label": "SUPERVISORY SCOPE (PROPOSED)",
+          "value": "Project management leadership; field coordination"
+        },
+        {
+          "label": "DOCUMENT STATUS",
+          "value": "Draft for management review"
+        }
+      ],
+      "overview": [
+        "The Director of Operations is accountable for construction delivery across the assigned project portfolio. The role leads operational planning, resource allocation and project management performance, ensuring projects are executed in accordance with contract requirements, company policies, budget, schedule, quality and safety expectations."
+      ],
+      "duties_page_1": [
+        {
+          "heading": "Portfolio planning and project execution",
+          "bullets": [
+            "Oversee the transition of awarded work from preconstruction to operations; verify that project objectives, contractual requirements, staffing, budgets and schedules are established.",
+            "Monitor portfolio schedules, milestones, procurement constraints, staffing and project risks; coordinate resources across projects with the General Superintendent and project managers.",
+            "Lead regular project performance reviews; assess progress, cost forecasts, change exposure, quality, safety and client issues; direct or escalate corrective action."
+          ]
+        },
+        {
+          "heading": "Project management leadership",
+          "bullets": [
+            "Lead, coach and evaluate Project Managers and assigned project management staff; establish consistent operating standards and clarify role responsibilities.",
+            "Review project delivery plans, schedule recovery strategies, procurement priorities and change management practices; make decisions within delegated authority.",
+            "Ensure project teams maintain reliable construction documentation, meeting records, issue logs and timely escalation of risks."
+          ]
+        },
+        {
+          "heading": "Client and contract administration",
+          "bullets": [
+            "Provide senior operational support for owner, design professional and subcontractor relationships; intervene in material disputes or performance concerns as appropriate.",
+            "Review significant contractual commitments, changes, notices and claims with project leadership and appropriate advisors; obtain required approvals before commitments are made."
+          ]
+        }
+      ],
+      "duties_page_2": [
+        {
+          "heading": "Financial performance and controls",
+          "bullets": [
+            "Partner with the CFO to review WIP, projected profitability, committed costs, billing, cash-flow risks and cost-to-complete estimates; require action on material variances.",
+            "Support monthly billing and reporting deadlines; reinforce approval authority and coordination between project management, field operations and Accounting.",
+            "Review project closeout status, unresolved contractual items and lessons learned; coordinate delivery of operational and financial closeout requirements."
+          ]
+        },
+        {
+          "heading": "Safety, quality and continuous improvement",
+          "bullets": [
+            "Coordinate with the General Superintendent to promote consistent field safety, quality, inspection and documentation standards across the portfolio.",
+            "Identify recurring process deficiencies, training needs and opportunities for improvement; implement approved operational procedures and monitor their effectiveness."
+          ]
+        }
+      ],
+      "qualifications": [
+        {
+          "heading": "Required (proposed)",
+          "bullets": [
+            "Progressive construction operations and project management experience, including leadership of multiple projects or project teams.",
+            "Strong working knowledge of scheduling, construction contracts, procurement, cost forecasting, change management and jobsite operations; demonstrated leadership and communication skills."
+          ]
+        },
+        {
+          "heading": "Preferred (proposed)",
+          "bullets": [
+            "Degree in construction management, engineering or related field; experience with complex custom construction and portfolio-level construction management software."
+          ]
+        }
+      ],
+      "work_environment_and_performance": [
+        "Work spans the office and active construction sites, including regular project visits and coordination with project and field teams. Reasonable accommodations may be available.",
+        "Performance is evaluated on portfolio profitability, schedule reliability, quality, safety leadership, client satisfaction, escalation and resolution of project risks, and team performance."
+      ],
+      "acknowledgment": [
+        "I acknowledge receipt of this position description and understand the responsibilities and expectations outlined. Duties may evolve to meet business needs."
+      ]
+    },
+    {
+      "document_id": "HR-JD-006",
+      "title": "Office / General Manager",
+      "filename": "Woolems Job Description - Office General Manager - Modern Draft.docx",
+      "job_family": "Corporate Administration",
+      "metadata": [
+        {
+          "label": "REPORTS TO (PROPOSED)",
+          "value": "Chief Executive Officer / designated executive"
+        },
+        {
+          "label": "FLSA CLASSIFICATION",
+          "value": "Pending HR review"
+        },
+        {
+          "label": "EMPLOYMENT TYPE",
+          "value": "Full-time (proposed)"
+        },
+        {
+          "label": "WORK LOCATION",
+          "value": "Corporate office"
+        },
+        {
+          "label": "SUPERVISORY SCOPE (PROPOSED)",
+          "value": "Administrative staff (as assigned)"
+        },
+        {
+          "label": "DOCUMENT STATUS",
+          "value": "Draft for management review"
+        }
+      ],
+      "overview": [
+        "The Office / General Manager is responsible for the efficient administration of Woolems’ corporate office and assigned business support functions. The role coordinates office resources, administrative processes and cross-functional communication, ensuring that employees receive dependable support and that records and office operations are maintained consistently."
+      ],
+      "duties_page_1": [
+        {
+          "heading": "Office operations and administration",
+          "bullets": [
+            "Oversee day-to-day office operations, facilities, supplies, equipment, telecommunications, mail and administrative services; coordinate vendor support within approved budgets and authority.",
+            "Maintain organized office procedures, contact directories, schedules and records; identify opportunities to streamline recurring administrative workflows.",
+            "Coordinate office access, security, maintenance and workspace needs with appropriate internal and external resources."
+          ]
+        },
+        {
+          "heading": "Employee and executive support",
+          "bullets": [
+            "Coordinate onboarding and offboarding logistics, employee communications, training schedules and office resources in partnership with HR, Accounting and department leaders.",
+            "Support executive calendars, meetings, correspondence, travel and company events as assigned; maintain confidentiality and professional discretion.",
+            "Coordinate administrative staffing and task assignments; supervise, coach and evaluate assigned administrative employees."
+          ]
+        },
+        {
+          "heading": "Records and business support",
+          "bullets": [
+            "Maintain designated corporate and administrative files; coordinate document retention and access in accordance with company policies.",
+            "Support the collection and tracking of administrative documentation, renewals, vendor agreements and required approvals; escalate upcoming deadlines and exceptions."
+          ]
+        }
+      ],
+      "duties_page_2": [
+        {
+          "heading": "Budget, procurement and cross-functional coordination",
+          "bullets": [
+            "Monitor office operating expenses and vendor commitments; prepare or route purchase requests and expense documentation in accordance with company procedures.",
+            "Coordinate with Accounting on invoice processing and reconcile administrative purchasing records; do not authorize expenditures beyond delegated limits.",
+            "Serve as a liaison among office staff, project teams and executive leadership to resolve administrative issues and facilitate communication."
+          ]
+        },
+        {
+          "heading": "Process improvement and continuity",
+          "bullets": [
+            "Maintain administrative checklists, procedures and backup coverage for recurring responsibilities; assist with continuity planning and office technology coordination.",
+            "Identify administrative, confidentiality or service issues and escalate them to the appropriate executive, HR, Accounting or IT authority."
+          ]
+        }
+      ],
+      "qualifications": [
+        {
+          "heading": "Required (proposed)",
+          "bullets": [
+            "Experience in office administration or business operations, including coordination of vendors, employees and multiple priorities.",
+            "Strong organization, communication, discretion and proficiency with office productivity and document management software."
+          ]
+        },
+        {
+          "heading": "Preferred (proposed)",
+          "bullets": [
+            "Experience in a construction or professional-services environment; office management, HR administration or bookkeeping experience; relevant business education."
+          ]
+        }
+      ],
+      "work_environment_and_performance": [
+        "Work is primarily office-based, involving computer use, meetings, communication and coordination of office resources. Reasonable accommodations may be available.",
+        "Performance is evaluated on reliability of office services, timeliness and accuracy of administrative records, responsiveness, expense discipline, confidentiality and employee support."
+      ],
+      "acknowledgment": [
+        "I acknowledge receipt of this position description and understand the responsibilities and expectations outlined. Duties may evolve to meet business needs."
+      ]
+    },
+    {
+      "document_id": "HR-JD-007",
+      "title": "Project Engineer",
+      "filename": "Woolems Job Description - Project Engineer - Modern Draft.docx",
+      "job_family": "Construction Operations / Project Management",
+      "metadata": [
+        {
+          "label": "REPORTS TO (PROPOSED)",
+          "value": "Project Manager / Assistant Project Manager"
+        },
+        {
+          "label": "FLSA CLASSIFICATION",
+          "value": "Pending HR review"
+        },
+        {
+          "label": "EMPLOYMENT TYPE",
+          "value": "Full-time (proposed)"
+        },
+        {
+          "label": "WORK LOCATION",
+          "value": "Office and project sites"
+        },
+        {
+          "label": "SUPERVISORY SCOPE (PROPOSED)",
+          "value": "None anticipated"
+        },
+        {
+          "label": "DOCUMENT STATUS",
+          "value": "Draft for management review"
+        }
+      ],
+      "overview": [
+        "The Project Engineer supports the project management and field teams by maintaining construction documentation, tracking information flow and coordinating technical and administrative tasks. The role helps ensure current project information is available to the right parties and that open issues are tracked through resolution. It is a construction coordination role, not an independent design or licensed engineering role."
+      ],
+      "duties_page_1": [
+        {
+          "heading": "Construction documents and information management",
+          "bullets": [
+            "Maintain current drawing sets, specifications, revisions, distribution logs and project files in designated systems; identify missing or superseded information.",
+            "Prepare, track and distribute requests for information and submittals under project management direction; maintain action logs and follow up on outstanding responses.",
+            "Assist with reviewing document completeness, scope coordination and constructability questions; refer design decisions to authorized design professionals."
+          ]
+        },
+        {
+          "heading": "Project coordination and procurement support",
+          "bullets": [
+            "Assist with bid packages, scope comparisons and procurement tracking; maintain logs for submittals, long-lead materials and scheduled deliveries.",
+            "Coordinate information with subcontractors, suppliers, the Superintendent and design team; promptly elevate conflicts, material delays or unresolved technical questions.",
+            "Support project progress meetings by preparing agendas, documenting decisions and assigned actions, and distributing approved meeting records."
+          ]
+        },
+        {
+          "heading": "Schedule, quality and field support",
+          "bullets": [
+            "Assist in gathering progress information and updating schedule activities and short-term look-ahead plans under PM and Superintendent direction.",
+            "Support field documentation, site observations, inspection tracking and quality checklists; document and report deficiencies without directing unauthorized design changes."
+          ]
+        }
+      ],
+      "duties_page_2": [
+        {
+          "heading": "Cost and change management support",
+          "bullets": [
+            "Assist in identifying potential changes, collecting subcontractor pricing and organizing backup documentation for PM review; maintain change and commitment logs.",
+            "Support review of payment application backup and progress documentation as assigned; route financial discrepancies to the PM and Project Accountant."
+          ]
+        },
+        {
+          "heading": "Closeout and record integrity",
+          "bullets": [
+            "Track punch list items, inspection records, warranties, operation and maintenance manuals, as-built information and other required closeout documentation.",
+            "Maintain accurate, timely project records; safeguard confidential information and follow project approval, communication and document control procedures."
+          ]
+        }
+      ],
+      "qualifications": [
+        {
+          "heading": "Required (proposed)",
+          "bullets": [
+            "Construction-related education, training or relevant work experience; ability to read and interpret construction drawings and specifications.",
+            "Proficiency with spreadsheets, document management and project coordination software; strong attention to detail, communication and task follow-through."
+          ]
+        },
+        {
+          "heading": "Preferred (proposed)",
+          "bullets": [
+            "Degree or coursework in construction management, engineering, architecture or related discipline; internship or early-career construction experience."
+          ]
+        }
+      ],
+      "work_environment_and_performance": [
+        "Work includes office-based coordination and visits to active construction sites; essential activities include reviewing documents and observing work areas. Reasonable accommodations may be available.",
+        "Performance is evaluated on document accuracy, timely RFI and submittal tracking, procurement follow-through, communication, responsiveness and timely escalation of project issues."
+      ],
+      "acknowledgment": [
+        "I acknowledge receipt of this position description and understand the responsibilities and expectations outlined. Duties may evolve to meet business needs."
+      ]
+    },
+    {
+      "document_id": "HR-JD-008",
+      "title": "Assistant Project Manager",
+      "filename": "Woolems Job Description - Assistant Project Manager - Modern Draft.docx",
+      "job_family": "Construction Operations / Project Management",
+      "metadata": [
+        {
+          "label": "REPORTS TO (PROPOSED)",
+          "value": "Project Manager"
+        },
+        {
+          "label": "FLSA CLASSIFICATION",
+          "value": "Pending HR review"
+        },
+        {
+          "label": "EMPLOYMENT TYPE",
+          "value": "Full-time (proposed)"
+        },
+        {
+          "label": "WORK LOCATION",
+          "value": "Office and project sites"
+        },
+        {
+          "label": "SUPERVISORY SCOPE (PROPOSED)",
+          "value": "Project support staff (as assigned)"
+        },
+        {
+          "label": "DOCUMENT STATUS",
+          "value": "Draft for management review"
+        }
+      ],
+      "overview": [
+        "The Assistant Project Manager supports the Project Manager in planning, coordinating and administering assigned construction projects. The role manages delegated work packages and project controls, coordinates the flow of information among project participants and helps achieve schedule, cost, quality and client service objectives within defined authority."
+      ],
+      "duties_page_1": [
+        {
+          "heading": "Planning, schedule and project coordination",
+          "bullets": [
+            "Assist in developing and maintaining project schedules, milestones and procurement plans; track assigned activities, constraints and recovery actions.",
+            "Coordinate assigned work packages with the Superintendent, subcontractors, suppliers and design professionals; follow up on outstanding decisions and report schedule risks.",
+            "Prepare and distribute meeting records, action logs and progress information; manage assigned project communications in accordance with PM direction."
+          ]
+        },
+        {
+          "heading": "Contract and document administration",
+          "bullets": [
+            "Review assigned plans, specifications and scope documents; identify coordination issues, constructability concerns and changes requiring PM or design-team action.",
+            "Oversee assigned requests for information, submittals, drawing control, permits and inspection documentation; verify timely follow-up and escalation.",
+            "Assist the PM with bid analysis, scope leveling, subcontracts, purchase orders, buyout and procurement tracking; obtain required approvals before commitments."
+          ]
+        },
+        {
+          "heading": "Financial and change management",
+          "bullets": [
+            "Track costs, commitments, potential changes and approved change orders for assigned scopes; prepare supporting documentation and assist with budget and forecast updates.",
+            "Assist with review of subcontractor payment applications and owner billing backup, verifying assigned scope and progress information in coordination with the PM and Project Accountant."
+          ]
+        }
+      ],
+      "duties_page_2": [
+        {
+          "heading": "Field coordination, quality and safety",
+          "bullets": [
+            "Coordinate assigned work with field leadership; participate in site reviews, identify quality or safety concerns and communicate deficiencies to the appropriate responsible party.",
+            "Support inspection readiness, punch list tracking, corrective action and resolution of design or trade coordination issues."
+          ]
+        },
+        {
+          "heading": "Leadership and closeout",
+          "bullets": [
+            "Coordinate assigned Project Engineers and project support staff; provide direction and coaching within the responsibilities delegated by the PM.",
+            "Track turnover, warranties, closeout documents and outstanding subcontractor items; support completion of operational and financial closeout.",
+            "Escalate material cost, schedule, contract or client issues promptly; exercise approval and communication authority only as delegated."
+          ]
+        }
+      ],
+      "qualifications": [
+        {
+          "heading": "Required (proposed)",
+          "bullets": [
+            "Relevant construction project coordination or assistant project management experience; working knowledge of scheduling, construction documents, procurement and project cost controls.",
+            "Ability to interpret construction drawings, manage multiple priorities, communicate with trade partners and use construction management software."
+          ]
+        },
+        {
+          "heading": "Preferred (proposed)",
+          "bullets": [
+            "Degree in construction management, engineering or related field; experience in high-end residential or commercial construction and management of assigned scopes or work packages."
+          ]
+        }
+      ],
+      "work_environment_and_performance": [
+        "Work includes office-based administration and regular visits to active construction sites. Essential activities include reviewing documents and observing construction progress. Reasonable accommodations may be available.",
+        "Performance is evaluated on completion of delegated tasks, schedule and procurement tracking, documentation quality, cost and change awareness, issue resolution and team coordination."
+      ],
+      "acknowledgment": [
+        "I acknowledge receipt of this position description and understand the responsibilities and expectations outlined. Duties may evolve to meet business needs."
+      ]
+    },
+    {
+      "document_id": "HR-JD-009",
+      "title": "Chief Estimator",
+      "filename": "Woolems Job Description - Chief Estimator - Modern Draft.docx",
+      "job_family": "Preconstruction",
+      "metadata": [
+        {
+          "label": "REPORTS TO (PROPOSED)",
+          "value": "Chief Executive Officer / designated executive"
+        },
+        {
+          "label": "FLSA CLASSIFICATION",
+          "value": "Pending HR review"
+        },
+        {
+          "label": "EMPLOYMENT TYPE",
+          "value": "Full-time (proposed)"
+        },
+        {
+          "label": "WORK LOCATION",
+          "value": "Office and project sites"
+        },
+        {
+          "label": "SUPERVISORY SCOPE (PROPOSED)",
+          "value": "Estimating team (as assigned)"
+        },
+        {
+          "label": "DOCUMENT STATUS",
+          "value": "Draft for management review"
+        }
+      ],
+      "overview": [
+        "The Chief Estimator is accountable for the accuracy, completeness and timely delivery of construction estimates and assigned preconstruction deliverables. The role leads estimating strategy, evaluates scope, pricing and risks, develops qualified trade coverage, and supports informed pursuit and award decisions and a coordinated transition to Operations."
+      ],
+      "duties_page_1": [
+        {
+          "heading": "Estimating and preconstruction planning",
+          "bullets": [
+            "Lead preparation of conceptual, schematic, design-development and detailed estimates appropriate to the available documents and intended contract structure.",
+            "Review plans, specifications and project requirements; establish scope breakdowns, estimating assumptions, quantity takeoffs, allowances, exclusions and contingency recommendations.",
+            "Evaluate constructability, logistics, self-performed labor, subcontractor scope, material pricing, market conditions and schedule impacts; identify risks and opportunities."
+          ]
+        },
+        {
+          "heading": "Trade bidding and market intelligence",
+          "bullets": [
+            "Develop bid packages and scope requirements; solicit and evaluate qualified subcontractor and supplier proposals with appropriate trade coverage.",
+            "Level bids, identify omissions and overlaps, clarify assumptions and compare pricing on a consistent basis; maintain documented estimate backup and pricing history.",
+            "Maintain constructive trade partner relationships and current knowledge of labor, materials, lead times and market trends; identify potential procurement risks."
+          ]
+        },
+        {
+          "heading": "Estimate review and client support",
+          "bullets": [
+            "Lead internal estimate reviews with Operations, executive leadership and Accounting as appropriate; communicate assumptions, qualifications and risk exposure.",
+            "Prepare approved proposals, alternates, value-engineering options and estimate presentations; coordinate client and design-team questions with authorized representatives."
+          ]
+        }
+      ],
+      "duties_page_2": [
+        {
+          "heading": "Budget handoff and change support",
+          "bullets": [
+            "Coordinate preconstruction-to-operations handoff, including scope, baseline estimates, trade bids, allowances, exclusions, procurement risks and unresolved design issues.",
+            "Support Project Managers with cost comparisons, scope reconciliation and complex pricing requests as assigned; capture actual cost feedback for future estimates."
+          ]
+        },
+        {
+          "heading": "Leadership and process control",
+          "bullets": [
+            "Lead and develop assigned estimators; establish estimate review, document control and deadline standards.",
+            "Maintain reliable estimating templates, cost data and bid records; protect confidential pricing and ensure proposal and contract commitments receive required authorization.",
+            "Track estimating accuracy, bid outcomes and feedback; recommend process improvements and lessons learned."
+          ]
+        }
+      ],
+      "qualifications": [
+        {
+          "heading": "Required (proposed)",
+          "bullets": [
+            "Progressive construction estimating experience, including detailed quantity takeoffs, subcontractor bid analysis and preparation of comprehensive project estimates.",
+            "Strong knowledge of construction means and methods, cost drivers and estimating software; demonstrated analytical, negotiation and communication skills."
+          ]
+        },
+        {
+          "heading": "Preferred (proposed)",
+          "bullets": [
+            "Degree in construction management, engineering or related field; experience estimating complex custom construction and leading preconstruction or estimating teams."
+          ]
+        }
+      ],
+      "work_environment_and_performance": [
+        "Work is primarily office-based, with project-site visits, pre-bid meetings and coordination with owners, design professionals and trade partners. Reasonable accommodations may be available.",
+        "Performance is evaluated on estimate completeness and accuracy, scope coverage, timely deliverables, risk identification, estimating documentation, trade engagement and quality of project handoffs."
+      ],
+      "acknowledgment": [
+        "I acknowledge receipt of this position description and understand the responsibilities and expectations outlined. Duties may evolve to meet business needs."
+      ]
+    },
+    {
+      "document_id": "HR-JD-010",
+      "title": "General Superintendent",
+      "filename": "Woolems Job Description - General Superintendent - Modern Draft.docx",
+      "job_family": "Construction Operations / Field Operations",
+      "metadata": [
+        {
+          "label": "REPORTS TO (PROPOSED)",
+          "value": "Director of Operations"
+        },
+        {
+          "label": "FLSA CLASSIFICATION",
+          "value": "Pending HR review"
+        },
+        {
+          "label": "EMPLOYMENT TYPE",
+          "value": "Full-time (proposed)"
+        },
+        {
+          "label": "WORK LOCATION",
+          "value": "Project sites and office"
+        },
+        {
+          "label": "SUPERVISORY SCOPE (PROPOSED)",
+          "value": "Superintendents and assigned field leaders"
+        },
+        {
+          "label": "DOCUMENT STATUS",
+          "value": "Draft for management review"
+        }
+      ],
+      "overview": [
+        "The General Superintendent is accountable for consistent field execution across the assigned project portfolio. The role leads field personnel, coordinates resources, reinforces safety and quality standards and supports Superintendents in delivering projects in accordance with approved schedules, construction documents and company procedures."
+      ],
+      "duties_page_1": [
+        {
+          "heading": "Portfolio field operations and staffing",
+          "bullets": [
+            "Oversee field execution across assigned construction projects; coordinate mobilization, field staffing, equipment and shared resources with the Director of Operations and Project Managers.",
+            "Review project schedules and field look-ahead plans; identify sequencing, manpower, logistics and procurement constraints and coordinate corrective action.",
+            "Visit assigned sites regularly to assess progress, readiness, coordination, workmanship and field conditions; communicate material risks and support resolution."
+          ]
+        },
+        {
+          "heading": "Field leadership and development",
+          "bullets": [
+            "Lead, coach and evaluate Superintendents and assigned field leaders; reinforce expectations for planning, communication, documentation and professional conduct.",
+            "Coordinate field staffing and coverage plans, identify training needs and support development of field personnel.",
+            "Establish consistent approaches to trade coordination, site logistics, field reporting and transition between project phases."
+          ]
+        },
+        {
+          "heading": "Safety and quality oversight",
+          "bullets": [
+            "Reinforce company safety and quality requirements; monitor field implementation, address deficiencies and escalate incidents or material concerns to appropriate leadership.",
+            "Support site-specific planning, inspections and corrective actions; ensure appropriately trained and authorized personnel are assigned to designated safety responsibilities."
+          ]
+        }
+      ],
+      "duties_page_2": [
+        {
+          "heading": "Project controls and cross-functional coordination",
+          "bullets": [
+            "Partner with Project Managers on field sequencing, resource planning, productivity, constructability issues and schedule recovery; communicate changes that may affect cost or contract scope.",
+            "Review field progress, documentation and inspection readiness; help resolve recurring coordination problems without bypassing project change or approval procedures.",
+            "Coordinate with preconstruction and Operations on constructability reviews, mobilization planning and field lessons learned."
+          ]
+        },
+        {
+          "heading": "Turnover and continuous improvement",
+          "bullets": [
+            "Monitor project turnover, punch list completion, final inspections and field closeout; coordinate resource support for outstanding work.",
+            "Identify recurring safety, quality, productivity and coordination issues across projects; recommend and implement approved process improvements."
+          ]
+        }
+      ],
+      "qualifications": [
+        {
+          "heading": "Required (proposed)",
+          "bullets": [
+            "Progressive field supervision and construction experience, including leadership of multiple crews, projects or Superintendents.",
+            "Strong knowledge of construction means and methods, trade sequencing, site logistics, scheduling, quality control and applicable safety practices."
+          ]
+        },
+        {
+          "heading": "Preferred (proposed)",
+          "bullets": [
+            "Experience with high-end residential and commercial construction; leadership training and appropriate construction safety credentials, such as OSHA 30-hour training, first aid and CPR."
+          ]
+        }
+      ],
+      "work_environment_and_performance": [
+        "Work requires regular visits to active construction sites, field meetings and coordination across projects. Site access may involve uneven surfaces, stairs and changing conditions. Reasonable accommodations may be available.",
+        "Performance is evaluated on field schedule execution, safety leadership, quality consistency, staffing effectiveness, productivity, documentation and development of field leaders."
+      ],
+      "acknowledgment": [
+        "I acknowledge receipt of this position description and understand the responsibilities and expectations outlined. Duties may evolve to meet business needs."
+      ]
+    },
+    {
+      "document_id": "HR-JD-011",
+      "title": "Superintendent",
+      "filename": "Woolems Job Description - Superintendent - Modern Draft.docx",
+      "job_family": "Construction Operations / Field Operations",
+      "metadata": [
+        {
+          "label": "REPORTS TO (PROPOSED)",
+          "value": "General Superintendent / Director of Operations"
+        },
+        {
+          "label": "FLSA CLASSIFICATION",
+          "value": "Pending HR review"
+        },
+        {
+          "label": "EMPLOYMENT TYPE",
+          "value": "Full-time (proposed)"
+        },
+        {
+          "label": "WORK LOCATION",
+          "value": "Assigned project sites"
+        },
+        {
+          "label": "SUPERVISORY SCOPE (PROPOSED)",
+          "value": "Assigned field personnel and trade coordination"
+        },
+        {
+          "label": "DOCUMENT STATUS",
+          "value": "Draft for management review"
+        }
+      ],
+      "overview": [
+        "The Superintendent is accountable for day-to-day field execution of assigned construction projects. The role plans and coordinates jobsite activities, supervises assigned field personnel, directs trade coordination and monitors safety, quality, schedule and site conditions in partnership with the Project Manager."
+      ],
+      "duties_page_1": [
+        {
+          "heading": "Daily field planning and schedule execution",
+          "bullets": [
+            "Develop and communicate daily work plans and short-term look-ahead schedules aligned with the master project schedule; coordinate trade sequencing, manpower and work-area readiness.",
+            "Coordinate site mobilization, deliveries, access, storage, equipment, temporary facilities and housekeeping; identify logistics or material constraints before they affect progress.",
+            "Monitor work progress and productivity; communicate schedule risks, constructability concerns and resource needs to the PM and General Superintendent."
+          ]
+        },
+        {
+          "heading": "Field leadership and trade coordination",
+          "bullets": [
+            "Direct assigned field personnel and coordinate subcontractor activities; communicate daily priorities, site rules, work interfaces and required corrective actions.",
+            "Lead field coordination meetings and document decisions, constraints and action items; promote constructive communication among trades and project stakeholders.",
+            "Coordinate with the PM on RFIs, submittals, scope questions and potential changes; obtain clarification and authorization through established procedures before directing changed work."
+          ]
+        },
+        {
+          "heading": "Quality and inspection readiness",
+          "bullets": [
+            "Review work against current approved drawings, specifications and quality requirements; document deficiencies and coordinate corrective work.",
+            "Coordinate required inspections, testing, trade readiness and follow-up; maintain records and notify the PM of failures or unresolved conditions."
+          ]
+        }
+      ],
+      "duties_page_2": [
+        {
+          "heading": "Site safety and documentation",
+          "bullets": [
+            "Reinforce and implement company site safety procedures; identify and address unsafe conditions, stop unsafe work in accordance with company policy and promptly report incidents or concerns.",
+            "Coordinate appropriate safety meetings, site access procedures and designated inspection responsibilities; engage qualified personnel for tasks requiring specific training or authorization.",
+            "Maintain accurate daily reports, including manpower, work progress, weather, deliveries, significant events and constraints; provide timely information to project management."
+          ]
+        },
+        {
+          "heading": "Project closeout and client service",
+          "bullets": [
+            "Coordinate field punch list completion, final site inspections, turnover readiness and corrective or warranty work as assigned.",
+            "Maintain professional jobsite conduct, protect completed work and existing property, and coordinate client or design-team site communications with the PM."
+          ]
+        }
+      ],
+      "qualifications": [
+        {
+          "heading": "Required (proposed)",
+          "bullets": [
+            "Relevant experience supervising construction field operations, including coordination of multiple trades and work phases.",
+            "Ability to interpret construction documents, plan field activities, identify quality issues and use project reporting and scheduling tools.",
+            "Working knowledge of jobsite safety practices; required safety training and credentials to be confirmed based on assigned responsibilities."
+          ]
+        },
+        {
+          "heading": "Preferred (proposed)",
+          "bullets": [
+            "Experience with high-end custom residential construction or commercial renovations; OSHA 30-hour training, first aid and CPR credentials, subject to company requirements."
+          ]
+        }
+      ],
+      "work_environment_and_performance": [
+        "Work is primarily on active construction sites, including walking work areas, accessing inspection locations and exposure to changing weather and site conditions. Essential physical functions must be confirmed by HR; reasonable accommodations may be available.",
+        "Performance is evaluated on schedule execution, coordination, safety and quality oversight, inspection readiness, documentation, trade performance and timely completion of punch and closeout work."
+      ],
+      "acknowledgment": [
+        "I acknowledge receipt of this position description and understand the responsibilities and expectations outlined. Duties may evolve to meet business needs."
+      ]
+    },
+    {
+      "document_id": "HR-JD-012",
+      "title": "Assistant Superintendent",
+      "filename": "Woolems Job Description - Assistant Superintendent - Modern Draft.docx",
+      "job_family": "Construction Operations / Field Operations",
+      "metadata": [
+        {
+          "label": "REPORTS TO (PROPOSED)",
+          "value": "Superintendent"
+        },
+        {
+          "label": "FLSA CLASSIFICATION",
+          "value": "Pending HR review"
+        },
+        {
+          "label": "EMPLOYMENT TYPE",
+          "value": "Full-time (proposed)"
+        },
+        {
+          "label": "WORK LOCATION",
+          "value": "Assigned project sites"
+        },
+        {
+          "label": "SUPERVISORY SCOPE (PROPOSED)",
+          "value": "Assigned field personnel (as delegated)"
+        },
+        {
+          "label": "DOCUMENT STATUS",
+          "value": "Draft for management review"
+        }
+      ],
+      "overview": [
+        "The Assistant Superintendent supports the Superintendent in daily jobsite coordination, work sequencing, field documentation, safety and quality monitoring. The role supervises delegated areas or scopes of work and helps ensure trades are prepared, coordinated and progressing in accordance with project requirements."
+      ],
+      "duties_page_1": [
+        {
+          "heading": "Field planning and coordination",
+          "bullets": [
+            "Assist in preparing daily activities and look-ahead plans; coordinate assigned trades, work areas, crew readiness, material deliveries and access requirements.",
+            "Monitor progress in assigned areas; identify scheduling constraints, trade conflicts and material shortages, and escalate issues to the Superintendent.",
+            "Coordinate daily work assignments for delegated personnel; follow up on completion and communicate field status and outstanding needs."
+          ]
+        },
+        {
+          "heading": "Construction documents and quality",
+          "bullets": [
+            "Review current approved drawings, specifications and installation requirements for assigned work; communicate discrepancies to the Superintendent and project management.",
+            "Observe workmanship and document deficiencies; coordinate correction of assigned punch items and support inspection readiness.",
+            "Assist with field measurements, progress photographs, daily reports and trade documentation; maintain accurate records in designated systems."
+          ]
+        },
+        {
+          "heading": "Safety and site logistics",
+          "bullets": [
+            "Reinforce company safety procedures, site housekeeping and orderly access; report hazards, incidents and unsafe conditions promptly and stop unsafe work in accordance with company policy.",
+            "Assist with material staging, equipment coordination, site protection and temporary facilities under the Superintendent’s direction."
+          ]
+        }
+      ],
+      "duties_page_2": [
+        {
+          "heading": "Team support and communication",
+          "bullets": [
+            "Participate in field coordination meetings; communicate assigned actions, track completion and report unresolved issues.",
+            "Support subcontractor coordination and employee training as assigned; refer scope changes, design decisions and commitments to authorized project leadership.",
+            "Maintain professional communications with trades and project stakeholders, consistent with the Superintendent’s direction."
+          ]
+        },
+        {
+          "heading": "Turnover and closeout",
+          "bullets": [
+            "Assist with punch list tracking, corrective work, inspections, turnover activities and protection of finished work.",
+            "Support orderly demobilization, cleaning and documentation of completed assigned work."
+          ]
+        }
+      ],
+      "qualifications": [
+        {
+          "heading": "Required (proposed)",
+          "bullets": [
+            "Construction field experience with ability to read drawings, coordinate tasks and communicate with trade personnel.",
+            "Working knowledge of jobsite safety and construction sequencing; ability to maintain accurate field documentation and follow procedures."
+          ]
+        },
+        {
+          "heading": "Preferred (proposed)",
+          "bullets": [
+            "Experience in a crew leadership or field coordination position; construction safety training, first aid and CPR credentials appropriate to assigned duties."
+          ]
+        }
+      ],
+      "work_environment_and_performance": [
+        "Work is primarily on active construction sites and involves regular access to work areas, observation of construction progress and exposure to changing site conditions. Essential physical functions must be confirmed; reasonable accommodations may be available.",
+        "Performance is evaluated on accuracy and timeliness of field reporting, completion of delegated work, trade coordination, inspection support, safety awareness and timely escalation."
+      ],
+      "acknowledgment": [
+        "I acknowledge receipt of this position description and understand the responsibilities and expectations outlined. Duties may evolve to meet business needs."
+      ]
+    },
+    {
+      "document_id": "HR-JD-013",
+      "title": "Foreman",
+      "filename": "Woolems Job Description - Foreman - Modern Draft.docx",
+      "job_family": "Construction Operations / Field Operations",
+      "metadata": [
+        {
+          "label": "REPORTS TO (PROPOSED)",
+          "value": "Superintendent / Assistant Superintendent"
+        },
+        {
+          "label": "FLSA CLASSIFICATION",
+          "value": "Pending HR review"
+        },
+        {
+          "label": "EMPLOYMENT TYPE",
+          "value": "Full-time (proposed)"
+        },
+        {
+          "label": "WORK LOCATION",
+          "value": "Assigned project sites"
+        },
+        {
+          "label": "SUPERVISORY SCOPE (PROPOSED)",
+          "value": "Assigned self-perform crew"
+        },
+        {
+          "label": "DOCUMENT STATUS",
+          "value": "Draft for management review"
+        }
+      ],
+      "overview": [
+        "The Foreman leads an assigned self-perform construction crew and is accountable for safe, efficient and quality execution of delegated work. The role translates the Superintendent’s work plan into daily crew assignments, monitors workmanship and productivity, coordinates materials and tools and reports progress and concerns."
+      ],
+      "duties_page_1": [
+        {
+          "heading": "Crew leadership and daily execution",
+          "bullets": [
+            "Review assigned work scope and daily production targets with the Superintendent; communicate expectations and assign tasks according to crew capability and authorized responsibilities.",
+            "Direct and monitor crew activities, sequencing, work readiness, productivity and completion; coordinate priorities with field leadership and adjoining trades.",
+            "Coach employees in approved work methods and company procedures; identify performance, staffing and training needs and communicate them to the Superintendent."
+          ]
+        },
+        {
+          "heading": "Work quality and materials",
+          "bullets": [
+            "Review current approved drawings and instructions for assigned work; verify workmanship against project requirements and report discrepancies before proceeding.",
+            "Coordinate materials, tools, equipment and work-area preparation; report shortages, damage, defective equipment and waste.",
+            "Identify and coordinate correction of deficiencies within assigned scope; protect completed work, materials and existing property."
+          ]
+        },
+        {
+          "heading": "Safety and housekeeping",
+          "bullets": [
+            "Communicate applicable site safety expectations and assigned task requirements; monitor crew compliance and report hazards or incidents to field leadership.",
+            "Promote safe, orderly work areas; stop unsafe work in accordance with company policy and ensure tasks requiring specific qualification are performed only by authorized personnel."
+          ]
+        }
+      ],
+      "duties_page_2": [
+        {
+          "heading": "Field records and communication",
+          "bullets": [
+            "Record crew time, work quantities, completed activities, equipment use and material needs as required; submit accurate information to field leadership.",
+            "Report progress, constraints, potential changes, incidents and quality issues; obtain direction before varying approved scope, methods or assignments.",
+            "Coordinate crew activities with other project personnel without making unauthorized contractual, purchasing or design commitments."
+          ]
+        },
+        {
+          "heading": "Completion and turnover",
+          "bullets": [
+            "Verify assigned work is complete and ready for inspection; assist with correction of punch items and follow-up work as directed.",
+            "Coordinate cleanup, tool accountability, material protection and orderly handoff of assigned work areas."
+          ]
+        }
+      ],
+      "qualifications": [
+        {
+          "heading": "Required (proposed)",
+          "bullets": [
+            "Demonstrated construction craft or crew leadership experience relevant to assigned work; ability to interpret instructions and construction drawings.",
+            "Strong communication, practical construction knowledge, attention to workmanship and understanding of applicable jobsite safety procedures."
+          ]
+        },
+        {
+          "heading": "Preferred (proposed)",
+          "bullets": [
+            "Prior foreman or lead-worker experience; relevant trade training and construction safety credentials appropriate to assigned responsibilities."
+          ]
+        }
+      ],
+      "work_environment_and_performance": [
+        "Work is performed on active construction sites and may include hands-on craft work, standing, walking, bending, carrying materials and exposure to changing weather and work conditions. Specific essential physical demands must be confirmed; reasonable accommodations may be available.",
+        "Performance is evaluated on crew productivity, quality, safety practices, reliable attendance, accurate field records, material and tool stewardship and timely completion of assigned work."
+      ],
+      "acknowledgment": [
+        "I acknowledge receipt of this position description and understand the responsibilities and expectations outlined. Duties may evolve to meet business needs."
+      ]
+    },
+    {
+      "document_id": "HR-JD-014",
+      "title": "Field Technician",
+      "filename": "Woolems Job Description - Field Technician - Modern Draft.docx",
+      "job_family": "Construction Operations / Field Operations",
+      "metadata": [
+        {
+          "label": "REPORTS TO (PROPOSED)",
+          "value": "Foreman / designated field supervisor"
+        },
+        {
+          "label": "FLSA CLASSIFICATION",
+          "value": "Pending HR review"
+        },
+        {
+          "label": "EMPLOYMENT TYPE",
+          "value": "Full-time (proposed)"
+        },
+        {
+          "label": "WORK LOCATION",
+          "value": "Assigned project sites"
+        },
+        {
+          "label": "SUPERVISORY SCOPE (PROPOSED)",
+          "value": "None anticipated"
+        },
+        {
+          "label": "DOCUMENT STATUS",
+          "value": "Draft for management review"
+        }
+      ],
+      "overview": [
+        "The Field Technician supports the safe and efficient execution of construction activities through hands-on field support, practical construction skills and attention to workmanship. The role assists field leadership and craft personnel with assigned tasks, material and equipment readiness, site protection and quality, while developing technical proficiency through supervised experience and training."
+      ],
+      "duties_page_1": [
+        {
+          "heading": "Construction execution and technical support",
+          "bullets": [
+            "Perform assigned general construction tasks, material handling, work-area preparation and cleanup in accordance with field instructions and approved methods.",
+            "Assist craft personnel with material preparation, basic measurements, layout support and other authorized construction tasks under appropriate supervision.",
+            "Use assigned hand tools, power tools and material-handling equipment only where trained and authorized; report defective equipment, damage and shortages promptly.",
+            "Coordinate with the Foreman or designated supervisor to understand work priorities, confirm instructions and communicate completion or constraints."
+          ]
+        },
+        {
+          "heading": "Materials, equipment and site logistics",
+          "bullets": [
+            "Receive, stage, load, unload and organize construction materials and supplies using approved methods; maintain orderly storage and access routes.",
+            "Maintain accountability for assigned tools, equipment and supplies; return items to designated storage and report missing or damaged items.",
+            "Assist with protection of existing structures, finished work and delivered materials; maintain clean, orderly work areas and dispose of debris according to site procedures."
+          ]
+        }
+      ],
+      "duties_page_2": [
+        {
+          "heading": "Quality, safety and professional development",
+          "bullets": [
+            "Perform assigned work with attention to accuracy and workmanship; identify and report deficiencies, damage or unclear conditions and assist with corrections as directed.",
+            "Follow jobsite orientation, applicable safety procedures and required protective equipment; report hazards, injuries, incidents or unsafe conditions and seek direction before proceeding with unsafe or unfamiliar tasks.",
+            "Perform only tasks within authorized responsibilities and demonstrated competency; seek guidance from qualified personnel when work requires additional training or specialized trade skills.",
+            "Participate in assigned training and on-the-job development; demonstrate reliability, professionalism and effective teamwork with field personnel and trade partners."
+          ]
+        }
+      ],
+      "qualifications": [
+        {
+          "heading": "Required (proposed)",
+          "bullets": [
+            "Ability to follow verbal and written directions, work cooperatively and perform the essential functions of assigned construction activities.",
+            "Willingness to complete required safety orientation and task-specific training; reliable attendance, attention to workmanship and responsible care of tools and materials."
+          ]
+        },
+        {
+          "heading": "Preferred (proposed)",
+          "bullets": [
+            "Construction field experience or training; familiarity with basic construction materials, measurements and hand tools appropriate to assigned duties."
+          ]
+        }
+      ],
+      "work_environment_and_performance": [
+        "Work is performed on active construction sites and may involve standing, walking, bending, reaching, carrying, pushing or pulling materials and exposure to changing weather and site conditions. Specific lifting, mobility and other essential physical demands must be validated for assigned work; reasonable accommodations may be available.",
+        "Performance is evaluated on safe work practices, reliability, completion and quality of assigned tasks, teamwork, site organization, care of equipment and demonstrated development of construction skills."
+      ],
+      "acknowledgment": [
+        "I acknowledge receipt of this position description and understand the responsibilities and expectations outlined. Duties may evolve to meet business needs."
+      ]
+    },
+    {
+      "document_id": "HR-JD-015",
+      "title": "Executive Assistant",
+      "filename": "Woolems Job Description - Executive Assistant - Modern Draft.docx",
+      "job_family": "Corporate Administration / Executive Support",
+      "metadata": [
+        {
+          "label": "REPORTS TO (PROPOSED)",
+          "value": "CEO / designated executive"
+        },
+        {
+          "label": "FLSA CLASSIFICATION",
+          "value": "Pending HR review"
+        },
+        {
+          "label": "EMPLOYMENT TYPE",
+          "value": "Full-time (proposed)"
+        },
+        {
+          "label": "WORK LOCATION",
+          "value": "Corporate office"
+        },
+        {
+          "label": "SUPERVISORY SCOPE (PROPOSED)",
+          "value": "None anticipated"
+        },
+        {
+          "label": "DOCUMENT STATUS",
+          "value": "Draft for management review"
+        }
+      ],
+      "overview": [
+        "The Executive Assistant provides high-level administrative, organizational and communication support to designated executive leadership. The role protects executive time, coordinates priorities and confidential information, and facilitates timely follow-through on business matters across Woolems’ corporate office, project teams and external relationships."
+      ],
+      "duties_page_1": [
+        {
+          "heading": "Executive calendar and priority management",
+          "bullets": [
+            "Manage executive calendars, appointments and competing priorities; coordinate meeting logistics, identify scheduling conflicts and prepare executives for upcoming commitments.",
+            "Coordinate business travel, itineraries, accommodations and related expense documentation in accordance with company procedures and delegated authority.",
+            "Maintain a reliable system for tracking executive requests, commitments, deadlines and follow-up items; communicate schedule changes and elevate urgent matters."
+          ]
+        },
+        {
+          "heading": "Communication and correspondence",
+          "bullets": [
+            "Screen, prioritize and route correspondence, phone calls and requests; draft professional communications for executive review and distribute authorized responses.",
+            "Serve as a professional point of contact with employees, owners, design professionals, trade partners and external advisors; refer substantive decisions to the appropriate executive or department.",
+            "Handle sensitive business, employee, client and financial information with discretion; maintain confidentiality and use approved communication and recordkeeping systems."
+          ]
+        },
+        {
+          "heading": "Meetings and executive materials",
+          "bullets": [
+            "Coordinate executive and leadership meetings, including agendas, meeting facilities, materials and attendee communications.",
+            "Prepare, proofread and organize presentations, reports, correspondence and briefing materials; compile information from appropriate departments for executive review.",
+            "Document meeting decisions and assigned action items when requested; track follow-through and maintain accurate records of approved materials."
+          ]
+        }
+      ],
+      "duties_page_2": [
+        {
+          "heading": "Executive administration and business support",
+          "bullets": [
+            "Maintain organized executive files, correspondence, contact information and records; follow company records retention and access procedures.",
+            "Coordinate signature routing, approval requests and execution logistics for designated documents; verify required approvals are obtained without making unauthorized commitments or signing on behalf of an executive unless expressly authorized.",
+            "Assist with executive initiatives, special projects and company events as assigned; coordinate with the Office / General Manager, Accounting and project teams to avoid duplication of responsibilities.",
+            "Prepare and route approved expense reports and administrative purchasing requests; monitor deadlines and resolve documentation questions with Accounting."
+          ]
+        },
+        {
+          "heading": "Administrative continuity and improvement",
+          "bullets": [
+            "Maintain procedures and backup information for recurring executive support functions; identify opportunities to improve scheduling, communication and administrative efficiency.",
+            "Exercise sound judgment in prioritizing requests; escalate matters involving policy, contractual, financial or personnel decisions to the responsible authority."
+          ]
+        }
+      ],
+      "qualifications": [
+        {
+          "heading": "Required (proposed)",
+          "bullets": [
+            "Demonstrated administrative or executive support experience, including calendar management, professional correspondence and coordination of confidential matters.",
+            "Excellent organizational, written and verbal communication skills; proficiency with office productivity, scheduling and document management software; ability to manage multiple deadlines with discretion and accuracy."
+          ]
+        },
+        {
+          "heading": "Preferred (proposed)",
+          "bullets": [
+            "Prior experience supporting senior executives in construction, real estate or a professional-services organization; relevant business or administrative education."
+          ]
+        }
+      ],
+      "work_environment_and_performance": [
+        "Work is primarily office-based and involves extensive computer use, communication, meetings and coordination with internal and external stakeholders. Reasonable accommodations may be available.",
+        "Performance is evaluated on executive support reliability, accuracy and timeliness of communications and documents, management of priorities and follow-up, confidentiality, responsiveness and effective cross-functional coordination."
+      ],
+      "acknowledgment": [
+        "I acknowledge receipt of this position description and understand the responsibilities and expectations outlined. Duties may evolve to meet business needs."
+      ]
+    }
+  ]
+}
